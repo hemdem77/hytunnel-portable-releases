@@ -12,7 +12,7 @@ Bu depo HY Tunnel portatif sunucu uygulamasının derlenmiş dağıtımlarını 
 
 Pencerenin kapatma düğmesi uygulamayı bildirim alanına küçültür; sunucu arka planda çalışır. Menüdeki **Çık** sunucuyu durdurur ve uygulamadan çıkar. Çalışırken ad değiştirmek kısa bir yeniden bağlantı başlatır.
 
-Arayüzde yalnız bağlantı durumu ve bağlı cihaz sayısı gösterilir. Client daveti, cihaz listesi ve log ekranı yoktur. Uygulama log dosyası tutmaz. Sunucu sertifikasının parolalı yedeği menüden alınabilir. Clientlar portatifi ana sunucunun listesinden otomatik bulur; ayrıca davet dosyası gerekmez.
+Arayüzde yalnız bağlantı durumu ve bağlı cihaz sayısı gösterilir. Client daveti, sertifika yedekleme, cihaz listesi ve log ekranı yoktur. Uygulama log dosyası tutmaz. Menüde sunucu sertifikası yükleme ve çıkış bulunur. Clientlar portatifi ana sunucunun listesinden otomatik bulur; ayrıca davet dosyası gerekmez.
 
 ## Linux
 
