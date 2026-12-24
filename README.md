@@ -20,7 +20,7 @@ Ana ekranda sunucu adı, bağlantı durumu ve bağlı cihaz sayısı gösterilir
 
 Güncellemeler sabit yayıncı imzası, paket boyutu ve SHA-256 ile doğrulanır. Yeni sürüm uygulandıktan sonra sağlık kontrolü yapılır; başarısızlıkta önceki EXE'ye dönülür ve aynı sorunlu sürüm otomatik tekrar denenmez. Sunucu çalışıyorsa güncelleme sırasında kısa bir yeniden bağlantı olur. Profil ve sunucu sertifikası korunur.
 
-**0.4.1 ve daha eski sürümlerde bir kez güncel ZIP'i indirip yeni EXE'yi açın.** Eski EXE'lere güncelleme özelliği uzaktan eklenemez. Sonraki imzalı güncellemeler uygulama tarafından alınır. Uygulamayı kendi kullanıcınızın yazabildiği kalıcı bir konumda tutun.
+**0.4.1 ve daha eski sürümlerde bir kez güncel ZIP'i indirin. Eski portatif arayüzünde üç nokta → Çık ile uygulamayı sonlandırın; ardından yeni EXE'yi açıp güç düğmesine basın.** Pencerenin X düğmesi yalnız arka plana küçültür, eski uygulamadan çıkış için menüdeki Çık kullanılmalıdır. Eski EXE'lere güncelleme özelliği uzaktan eklenemez. Sonraki imzalı güncellemeler uygulama tarafından alınır. Uygulamayı kendi kullanıcınızın yazabildiği kalıcı bir konumda tutun.
 
 ## Linux
 
