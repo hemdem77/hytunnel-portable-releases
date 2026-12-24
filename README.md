@@ -10,13 +10,13 @@ Bu depo HY Tunnel portatif sunucu uygulamasının derlenmiş dağıtımlarını 
 4. **Üç nokta → Ayarlar** bölümünde sunucu adını yazıp kırmızı **Kaydet** düğmesine tıklayın. Ad ana ekranda ve clientların sunucu listesinde görünür. Ana ekrandaki güç düğmesi sunucuyu başlatır/durdurur.
 5. İsterseniz **Üç nokta → Ayarlar → Windows ile başlat** seçeneğini işaretleyin. Uygulamanın dosyasını kalıcı bir konumda tutun.
 
-Pencerenin kapatma düğmesi uygulamayı bildirim alanına küçültür; sunucu arka planda çalışır. Menüdeki **Çık** sunucuyu durdurur ve uygulamadan çıkar. Çalışırken ad değiştirmek kısa bir yeniden bağlantı başlatır.
+Küçült (−) düğmesi pencereyi görev çubuğuna indirir. Kapat (X) düğmesi pencereyi gizler; sunucu bildirim alanında ve arka planda çalışmaya devam eder. Menüdeki **Çık** sunucuyu durdurur ve uygulamadan çıkar. Çalışırken ad değiştirmek kısa bir yeniden bağlantı başlatır.
 
 Ana ekranda sunucu adı, bağlantı durumu ve bağlı cihaz sayısı gösterilir. Bağlantı açık göstergesi yeşildir. İsim değiştirme, Windows başlangıcı ve sertifika yükleme Ayarlar bölümündedir. Client daveti, sertifika yedekleme, cihaz listesi ve log ekranı yoktur. Uygulama log dosyası tutmaz. Clientlar portatifi ana sunucunun listesinden otomatik bulur; ayrıca davet dosyası gerekmez.
 
 ## Windows güncellemeleri
 
-0.4.2 ve sonraki Windows sürümleri açılıştan kısa süre sonra ve uygulama açıkken saatte bir güncellemeleri kontrol eder. **Üç nokta → Güncellemeleri denetle** ile hemen kontrol edebilirsiniz. İndirme sırasında MB, yüzde ve ilerleme çubuğu görünür; pencereyi gizleyip aynı menüden tekrar açabilirsiniz.
+0.4.2 ve sonraki Windows sürümleri açılıştan kısa süre sonra ve uygulama açıkken saatte bir güncellemeleri kontrol eder. **Üç nokta → Güncellemeleri denetle** ile hemen kontrol edebilirsiniz. Güncel sürümde yeşil onay, kurulu sürüm ve son denetim saati gösterilir. Denetleme sırasında yükleme çubuğu görünmez. İlerleme çubuğu, MB ve yüzde yalnız yeni paket indirilirken görünür; pencereyi gizleyip aynı menüden tekrar açabilirsiniz. Bağlantı hatasında aynı ekrandan tekrar deneyebilirsiniz.
 
 Güncellemeler sabit yayıncı imzası, paket boyutu ve SHA-256 ile doğrulanır. Yeni sürüm uygulandıktan sonra sağlık kontrolü yapılır; başarısızlıkta önceki EXE'ye dönülür ve aynı sorunlu sürüm otomatik tekrar denenmez. Sunucu çalışıyorsa güncelleme sırasında kısa bir yeniden bağlantı olur. Profil ve sunucu sertifikası korunur.
 
